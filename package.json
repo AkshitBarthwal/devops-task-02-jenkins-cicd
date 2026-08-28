@@ -1,0 +1,29 @@
+{
+  "name": "devops-task-02-jenkins-cicd",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "jest --runInBand"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AkshitBarthwal/devops-task-02-jenkins-cicd.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AkshitBarthwal/devops-task-02-jenkins-cicd/issues"
+  },
+  "homepage": "https://github.com/AkshitBarthwal/devops-task-02-jenkins-cicd#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "jest": "^30.5.0",
+    "supertest": "^7.2.2"
+  }
+}
